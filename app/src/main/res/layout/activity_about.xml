@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_max="@dimen/reading_max_width">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="-12dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_arrow_back"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/app_name"
+                android:textColor="@color/text_primary"
+                android:textSize="32sp" />
+
+            <TextView
+                android:id="@+id/version_tv"
+                style="@style/IntroBody"
+                tools:text="Versi 1.0" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/bg_note"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    style="@style/IntroHeading"
+                    android:layout_marginTop="0dp"
+                    android:text="@string/disclaimer_title"
+                    android:textColor="@color/operator_text" />
+
+                <TextView
+                    style="@style/IntroBody"
+                    android:text="@string/disclaimer_body"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/IntroHeading"
+                android:text="@string/about_offline_title" />
+
+            <TextView
+                style="@style/IntroBody"
+                android:text="@string/about_offline_body" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_guide"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:letterSpacing="0"
+                android:text="@string/about_guide"
+                android:textAllCaps="false"
+                android:textSize="17sp"
+                app:cornerRadius="20dp" />
+
+            <TextView
+                style="@style/IntroBody"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="@string/about_author"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/link_tv"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center"
+                android:text="@string/about_link"
+                android:textColor="@color/operator_text"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

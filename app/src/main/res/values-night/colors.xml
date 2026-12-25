@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#12171F</color>
+    <color name="key_digit">#222A36</color>
+    <color name="key_operator">#3A2E1D</color>
+    <color name="operator_text">#FFB74D</color>
+    <color name="text_primary">#F1F4F9</color>
+    <color name="text_secondary">#A3AEBF</color>
+</resources>
