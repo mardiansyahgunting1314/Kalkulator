@@ -1,61 +1,61 @@
 # Kalkula
 
-Kalkulator Android sederhana untuk hitungan sehari-hari. Offline tanpa internet, open source, dan tanpa login.
+A simple Android calculator for everyday sums. Works offline, open source, and no login.
 
-> **Tentang proyek ini**
-> Ini adalah aplikasi pertama yang saya kembangkan, dibuat sebagai bagian dari proses belajar di bootcamp. Tujuannya untuk belajar, jadi untuk perhitungan penting mohon periksa kembali hasilnya.
+> **About this project**
+> This is the first app I developed, built as part of learning at a bootcamp. It is a learning project, so please double-check the results of important calculations.
 
-## Tampilan
+## Screenshots
 
-| Perkenalan | Ponsel |
+| Intro | Phone |
 |---|---|
-| <img src="docs/perkenalan.png" width="240" alt="Perkenalan Kalkula dengan pilihan bahasa"> | <img src="docs/ponsel.png" width="240" alt="Kalkula di ponsel"> |
+| <img src="docs/perkenalan.png" width="240" alt="Kalkula intro with the language choice"> | <img src="docs/ponsel.png" width="240" alt="Kalkula on a phone"> |
 
-<img src="docs/tablet.png" width="640" alt="Kalkula di tablet lanskap, layar hitung di kiri dan tombol di kanan">
+<img src="docs/tablet.png" width="640" alt="Kalkula on a landscape tablet, with the display on the left and the keys on the right">
 
-## Fitur
+## Features
 
-- Tambah, kurang, kali, bagi, dan sisa bagi (`%`)
-- Hasil sementara muncul selagi mengetik
-- Perkenalan singkat saat pertama dibuka, dan bisa dibaca lagi dari halaman Tentang
-- Tema terang dan gelap mengikuti pengaturan ponsel
-- Bahasa Indonesia dan Inggris, bisa dipilih di perkenalan dan halaman Tentang
-- Tata letak menyesuaikan ponsel dan tablet, potret maupun lanskap
+- Add, subtract, multiply, divide and remainder (`%`)
+- Live result while typing
+- Short intro on first launch, available again from the About page
+- Light and dark themes that follow the phone's setting
+- Indonesian and English, chosen in the intro or on the About page
+- Layouts for phones and tablets, portrait and landscape
 
-Tombol `%` menghitung sisa bagi, bukan persen. Contoh: `10 % 3` hasilnya `1`.
+The `%` key gives the remainder of a division, not a percentage. For example, `10 % 3` is `1`.
 
-## Memasang aplikasi
+## Install
 
-1. Unduh file APK terbaru dari halaman [Releases](https://github.com/mardiansyahgunting1314/Kalkulator/releases).
-2. Buka file itu di ponsel atau tablet Android 7.0 ke atas.
-3. Jika diminta, izinkan pemasangan dari sumber tidak dikenal.
+1. Download the latest APK from the [Releases](https://github.com/mardiansyahgunting1314/Kalkulator/releases) page.
+2. Open the file on a phone or tablet with Android 7.0 or later.
+3. Allow installs from unknown sources if asked.
 
-Versi baru bisa dipasang langsung di atas v1.0.0.
+New versions can be installed directly over v1.0.0.
 
-## Membangun dari kode sumber
+## Build from source
 
-Butuh Android Studio dengan Android SDK 33 dan JDK 11 atau 17. Buka folder ini di Android Studio, tunggu sinkronisasi Gradle selesai, lalu tekan **Run**. Aplikasi berjalan di Android 7.0 (API 24) ke atas.
+Requires Android Studio with Android SDK 33 and JDK 11 or 17. Open this folder in Android Studio, wait for the Gradle sync to finish, then press **Run**. The app runs on Android 7.0 (API 24) and later.
 
-Untuk menjalankan tes:
+To run the tests:
 
 ```bash
 sh gradlew testDebugUnitTest
 ```
 
-## Struktur kode
+## Code structure
 
-- `MainActivity.kt`: tombol dan tampilan kalkulator
-- `CalculatorEngine.kt`: ketikan dan perhitungan, terpisah dari Android agar mudah dites
-- `IntroActivity.kt` dan `AboutActivity.kt`: perkenalan dan halaman Tentang
+- `MainActivity.kt`: calculator keys and display
+- `CalculatorEngine.kt`: input and calculation, kept separate from Android so it is easy to test
+- `IntroActivity.kt` and `AboutActivity.kt`: the intro and the About page
 
-## Dibuat dengan
+## Built with
 
-Kotlin 1.7.20, Android Gradle Plugin 7.3.1, XML layout dengan View Binding, Material Components, dan [exp4j](https://www.objecthunter.net/exp4j/) untuk menghitung ekspresi.
+Kotlin 1.7.20, Android Gradle Plugin 7.3.1, XML layouts with View Binding, Material Components, and [exp4j](https://www.objecthunter.net/exp4j/) for evaluating expressions.
 
-## Pembuat
+## Author
 
-Dibuat oleh [Mardiansyah Gunting](https://github.com/mardiansyahgunting1314).
+Created by [Mardiansyah Gunting](https://github.com/mardiansyahgunting1314).
 
-## Lisensi
+## License
 
-Open source, lisensi MIT. Lihat [LICENSE](LICENSE).
+Open source under the MIT License. See [LICENSE](LICENSE).
