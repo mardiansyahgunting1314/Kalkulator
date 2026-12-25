@@ -5,6 +5,14 @@ Kalkulator Android sederhana untuk hitungan sehari-hari. Offline tanpa internet,
 > **Tentang proyek ini**
 > Ini adalah aplikasi pertama yang saya kembangkan, dibuat sebagai bagian dari proses belajar di bootcamp. Tujuannya untuk belajar, jadi untuk perhitungan penting mohon periksa kembali hasilnya.
 
+## Tampilan
+
+| Perkenalan | Ponsel |
+|---|---|
+| <img src="docs/perkenalan.png" width="240" alt="Perkenalan Kalkula dengan pilihan bahasa"> | <img src="docs/ponsel.png" width="240" alt="Kalkula di ponsel"> |
+
+<img src="docs/tablet.png" width="640" alt="Kalkula di tablet lanskap, layar hitung di kiri dan tombol di kanan">
+
 ## Fitur
 
 - Tambah, kurang, kali, bagi, dan sisa bagi (`%`)
