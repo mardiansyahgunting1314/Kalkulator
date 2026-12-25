@@ -71,6 +71,15 @@
                 style="@style/IntroBody"
                 android:text="@string/about_offline_body" />
 
+            <TextView
+                style="@style/IntroHeading"
+                android:layout_marginBottom="8dp"
+                android:text="@string/language" />
+
+            <include
+                android:id="@+id/language"
+                layout="@layout/view_language" />
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_guide"
                 android:layout_width="match_parent"

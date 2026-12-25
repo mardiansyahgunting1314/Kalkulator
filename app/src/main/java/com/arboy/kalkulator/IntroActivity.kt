@@ -12,6 +12,7 @@ class IntroActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         val binding = ActivityIntroBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.language.setUpLanguageSwitcher()
 
         preferences(this).edit().putBoolean(KEY_SEEN, true).apply()
         binding.btnStart.setOnClickListener { finish() }

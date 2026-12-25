@@ -14,6 +14,7 @@ class AboutActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         val binding = ActivityAboutBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        binding.language.setUpLanguageSwitcher()
 
         val version = packageManager.getPackageInfo(packageName, 0).versionName
         binding.versionTv.text = getString(R.string.about_version, version)

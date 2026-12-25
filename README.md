@@ -11,13 +11,22 @@ Kalkulator Android sederhana untuk hitungan sehari-hari. Offline tanpa internet,
 - Hasil sementara muncul selagi mengetik
 - Perkenalan singkat saat pertama dibuka, dan bisa dibaca lagi dari halaman Tentang
 - Tema terang dan gelap mengikuti pengaturan ponsel
+- Bahasa Indonesia dan Inggris, bisa dipilih di perkenalan dan halaman Tentang
 - Tata letak menyesuaikan ponsel dan tablet, potret maupun lanskap
 
 Tombol `%` menghitung sisa bagi, bukan persen. Contoh: `10 % 3` hasilnya `1`.
 
-## Menjalankan aplikasi
+## Memasang aplikasi
 
-Butuh Android Studio dengan Android SDK 32 dan JDK 11 atau 17. Buka folder ini di Android Studio, tunggu sinkronisasi Gradle selesai, lalu tekan **Run**. Aplikasi berjalan di Android 7.0 (API 24) ke atas.
+1. Unduh file APK terbaru dari halaman [Releases](https://github.com/mardiansyahgunting1314/Kalkulator/releases).
+2. Buka file itu di ponsel atau tablet Android 7.0 ke atas.
+3. Jika diminta, izinkan pemasangan dari sumber tidak dikenal.
+
+Versi baru bisa dipasang langsung di atas v1.0.0.
+
+## Membangun dari kode sumber
+
+Butuh Android Studio dengan Android SDK 33 dan JDK 11 atau 17. Buka folder ini di Android Studio, tunggu sinkronisasi Gradle selesai, lalu tekan **Run**. Aplikasi berjalan di Android 7.0 (API 24) ke atas.
 
 Untuk menjalankan tes:
 

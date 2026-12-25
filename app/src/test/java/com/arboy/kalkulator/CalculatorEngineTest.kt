@@ -5,6 +5,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.util.Locale
 
 class CalculatorEngineTest {
 
@@ -82,6 +83,29 @@ class CalculatorEngineTest {
             assertEquals(keys, engine.expression)
         }
         assertTrue(CalculatorEngine().equal())
+    }
+
+    @Test
+    fun `hitungan sama dan tetap terbaca setelah bahasa diganti`() {
+        val original = Locale.getDefault()
+        try {
+            for ((from, to) in listOf("id" to "en", "en" to "id")) {
+                Locale.setDefault(Locale(from))
+                val before = type("1234.5+0.25")
+                assertEquals("1234.75", before.preview())
+
+                // Layar dimuat ulang dalam bahasa lain dengan ketikan yang sama.
+                Locale.setDefault(Locale(to))
+                val after = CalculatorEngine(before.expression, before.isResult)
+                assertEquals("1234.75", after.preview())
+                assertTrue(after.equal())
+                after.operator('×')
+                after.digit('2')
+                assertEquals("2469.5", after.preview())
+            }
+        } finally {
+            Locale.setDefault(original)
+        }
     }
 
     @Test

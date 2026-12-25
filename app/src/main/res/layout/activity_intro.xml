@@ -25,6 +25,10 @@
                 android:orientation="vertical"
                 android:padding="24dp">
 
+                <include
+                    android:id="@+id/language"
+                    layout="@layout/view_language" />
+
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
