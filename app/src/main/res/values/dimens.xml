@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="expression_text">52sp</dimen>
+    <dimen name="expression_text_long">34sp</dimen>
+    <dimen name="result_text">22sp</dimen>
+    <dimen name="key_text">26sp</dimen>
+    <dimen name="key_margin">5dp</dimen>
+    <dimen name="screen_padding">11dp</dimen>
+    <dimen name="calculator_max_width">2000dp</dimen>
+    <dimen name="reading_max_width">2000dp</dimen>
+</resources>

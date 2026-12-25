@@ -1,3 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Kalkulator</string>
+    <string name="app_name" translatable="false">Kalkula</string>
+
+    <string name="empty_hint">Tap a number to start</string>
+    <string name="error_message">This can’t be calculated yet. Please check it.</string>
+    <string name="error_divide_by_zero">You can’t divide by zero. Change the divisor.</string>
+
+    <string name="info">About this app</string>
+    <string name="clear">Clear all</string>
+    <string name="backspace">Delete one character</string>
+    <string name="modulo">Remainder</string>
+    <string name="divide">Divide</string>
+    <string name="multiply">Multiply</string>
+    <string name="subtract">Subtract</string>
+    <string name="add">Add</string>
+    <string name="dot">Decimal point</string>
+    <string name="equal">Equals</string>
+
+    <string name="intro_title">Hi, this is Kalkula</string>
+    <string name="intro_subtitle">A simple calculator for everyday sums. Works offline without internet, open source, and no login.</string>
+    <string name="intro_preview_title">See the result as you type</string>
+    <string name="intro_preview_body">The result appears while you type. Tap = to use it in your next calculation.</string>
+    <string name="intro_fix_title">Made a typo? No problem</string>
+    <string name="intro_fix_body">The arrow key deletes one character. The C key clears everything.</string>
+    <string name="intro_modulo_title">The % key gives the remainder</string>
+    <string name="intro_modulo_body">Example: 10 % 3 is 1. It is not a percentage.</string>
+    <string name="disclaimer_title">About this app</string>
+    <string name="disclaimer_body">This is the first app I ever developed, made as part of my learning at a bootcamp. For important calculations, please double-check the result.</string>
+    <string name="intro_start">Start calculating</string>
+
+    <string name="back">Back</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_offline_title">Offline and open source</string>
+    <string name="about_offline_body">Kalkula works without internet and without an account. Open source, MIT license.</string>
+    <string name="about_guide">Show the guide again</string>
+    <string name="about_author">Made by Mardiansyah Gunting</string>
+    <string name="about_link" translatable="false">github.com/mardiansyahgunting1314</string>
+    <string name="about_url" translatable="false">https://github.com/mardiansyahgunting1314</string>
+    <string name="about_no_browser">There is no browser to open this link.</string>
+    <string name="language">Language</string>
+    <!-- Kode bahasa dari teks yang sedang tampil, untuk menandai tombol bahasa. -->
+    <string name="language_code">en</string>
+    <string name="language_id" translatable="false">Indonesia</string>
+    <string name="language_en" translatable="false">English</string>
 </resources>

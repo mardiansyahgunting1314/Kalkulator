@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="empty_hint">Ketuk angka untuk mulai</string>
+    <string name="error_message">Belum bisa dihitung. Coba periksa lagi.</string>
+    <string name="error_divide_by_zero">Tidak bisa dibagi nol. Ganti angka pembaginya.</string>
+
+    <string name="info">Tentang aplikasi</string>
+    <string name="clear">Hapus semua</string>
+    <string name="backspace">Hapus satu karakter</string>
+    <string name="modulo">Sisa bagi</string>
+    <string name="divide">Bagi</string>
+    <string name="multiply">Kali</string>
+    <string name="subtract">Kurang</string>
+    <string name="add">Tambah</string>
+    <string name="dot">Titik desimal</string>
+    <string name="equal">Sama dengan</string>
+
+    <string name="intro_title">Halo, ini Kalkula</string>
+    <string name="intro_subtitle">Kalkulator sederhana untuk hitungan sehari-hari. Offline tanpa internet, open source, dan tanpa login.</string>
+    <string name="intro_preview_title">Hasil langsung terlihat</string>
+    <string name="intro_preview_body">Hasil muncul selagi Anda mengetik. Ketuk = untuk memakainya di hitungan berikutnya.</string>
+    <string name="intro_fix_title">Salah ketik? Tenang</string>
+    <string name="intro_fix_body">Tombol panah menghapus satu karakter. Tombol C menghapus semuanya.</string>
+    <string name="intro_modulo_title">Tombol % untuk sisa bagi</string>
+    <string name="intro_modulo_body">Contoh: 10 % 3 hasilnya 1, bukan persen.</string>
+    <string name="disclaimer_title">Tentang aplikasi ini</string>
+    <string name="disclaimer_body">Ini aplikasi pertama yang saya kembangkan, dibuat sebagai bagian dari proses belajar di bootcamp. Untuk perhitungan penting, mohon periksa kembali hasilnya.</string>
+    <string name="intro_start">Mulai berhitung</string>
+
+    <string name="back">Kembali</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_offline_title">Offline dan open source</string>
+    <string name="about_offline_body">Kalkula bekerja tanpa internet dan tanpa akun. Open source, lisensi MIT.</string>
+    <string name="about_guide">Lihat petunjuk lagi</string>
+    <string name="about_author">Dibuat oleh Mardiansyah Gunting</string>
+    <string name="about_no_browser">Tidak ada browser untuk membuka tautan ini.</string>
+    <string name="language">Bahasa</string>
+    <string name="language_code">id</string>
+</resources>
